@@ -1,0 +1,16 @@
+﻿.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.sqlite
+*.sqlite3
+*.db
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+locust-results/
+benchmark-results/

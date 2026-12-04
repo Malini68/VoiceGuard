@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools==75.9.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yubi-voice-safety-audit"
+version = "1.0.0"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi==0.115.12",
+  "uvicorn==0.34.2",
+  "pydantic==2.11.4",
+  "httpx==0.28.1",
+]
